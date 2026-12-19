@@ -2,9 +2,9 @@
 
 **Fine-tune → serve → agent**: a small open model (Qwen2.5-3B) fine-tuned with QLoRA to answer Egyptian Civil Code questions *only* from retrieved articles, served with vLLM next to its base model, and wrapped in a tool-calling agent.
 
-This is the next step of [egyptian-civil-code-rag](https://github.com/0Xuser100/egyptian-civil-code-rag), which already has a 1,093-article bilingual corpus, a BGE-M3 + FAISS index and a 25-question evaluation set. Its RAG baseline shows that retrieval is not the bottleneck any more; generation is:
+This is the next step of [egyptian-civil-code-rag](https://github.com/mahmoud-abdelhamid-ai/egyptian-civil-code-rag), which already has a 1,093-article bilingual corpus, a BGE-M3 + FAISS index and a 25-question evaluation set. Its RAG baseline shows that retrieval is not the bottleneck any more; generation is:
 
-| Baseline (qwen2.5:3b on Ollama, from [`docs/rag_evaluation.md`](https://github.com/0Xuser100/egyptian-civil-code-rag/blob/main/docs/rag_evaluation.md)) | Score |
+| Baseline (qwen2.5:3b on Ollama, from [`docs/rag_evaluation.md`](https://github.com/mahmoud-abdelhamid-ai/egyptian-civil-code-rag/blob/main/docs/rag_evaluation.md)) | Score |
 |---|---:|
 | Retrieval recall@5 | 100% |
 | **Citation accuracy** | **60%** |
